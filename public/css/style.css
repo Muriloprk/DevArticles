@@ -1,0 +1,255 @@
+*{
+    font-family: "Montserrat";
+}
+body{
+    min-height: 100vh;
+    padding-bottom: 100px;
+    position: relative;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+header{
+  background-color: white;
+  border-bottom: 1px solid #5e9ce4;
+}
+
+/* Navbar */
+
+#mainNavbar{
+    margin-top: 5px;
+    
+}
+
+#navbar img{
+    width: 90px;
+    padding-left: 15px;
+}
+.nav-item :hover{
+    transform: scale(1.03); 
+}
+
+/* Mensagem de confirmação */
+.msg{
+  background-color: #D4EDDA;
+  color: #155724;
+  border: 1px solid #C3E6CB;
+  width: 100%;
+  margin-bottom: 0;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Search  */
+#search-geral{
+    padding: 0;
+}
+#search-container{
+    background: linear-gradient(to right, #5e9ce4, #333dca);
+    height: 250px;
+    text-align: center;
+    padding: 50px;
+}
+#search-container h2{
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+#search-container form{
+    width: 50%;
+    margin: 0 auto;
+}
+
+/* Home */
+#articles-container{
+    padding: 50px;
+}
+
+#articles-container h2{
+    margin-bottom: 10px;
+}
+
+#articles-container .subtitle{
+    color: #757575;
+    margin-bottom: 30px;
+}
+
+#cards-container{
+    display: flex;
+}
+
+#articles-container .card{
+    flex: 1 1 24%;
+    max-width: 25%;
+    border-radius: 10px;
+    padding: 0;
+    margin: 0.5%;
+    display: flex;
+    flex-direction: column;
+    position: relative;    
+}
+
+#articles-container img{
+    max-height: 200px;
+    width: 100%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.card .card-date{
+    font-size: 12px;
+    color: #ccc;
+}
+
+.card .card-title{
+    font-size: 20px;
+    color: #212121;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.card .card-devs{
+    font-size: 14px;
+    color: #757575;
+}
+
+
+/* Devs Create page */
+
+#dev-create-container{
+    padding: 30px;
+}
+
+#dev-create-container label{
+    font-weight: bold;
+}
+
+#dev-create-container input,
+#dev-create-container select,
+#dev-create-container textarea{
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* Articles Create page */
+#articles-create-container{
+    padding: 30px;
+}
+
+#articles-create-container label{
+    font-weight: bold;
+}
+
+#articles-create-container input,
+#articles-create-container select,
+#articles-create-container textarea{
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+#articles-create-container textarea{
+    height: 100px;
+}
+
+/* Dashboard devs */
+.dashboard-title-container{
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+
+.dashboard-devs-container th{
+    width: 8%;
+}
+
+.form-dashboard-dev{
+    display: inline-block;
+}
+
+.table td, 
+.table th {
+    vertical-align: middle;   
+    height: 60px;            
+    padding: 10px;            
+    white-space: nowrap;    
+    text-overflow: ellipsis; 
+    overflow: hidden;
+    max-width: 200px;
+}
+
+/* Dashboard articles */
+.dashboard-title-container{
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+
+.dashboard-articles-container th{
+    width: 20%;
+}
+
+.form-dashboard-article{
+    display: inline-block;
+}
+
+/* Edit page articles */
+.img-preview{
+    width: 100px;
+    margin-top: 10px;
+}
+
+/* Show articles */
+#image-container{
+    text-align: center;
+}
+
+#info-container{
+    padding-left: 15px;
+}
+
+#content-container{
+    padding-top: 10px;
+    margin-bottom: 50px;
+    font-size: 18px;
+    text-align: justify;
+}
+
+#image-container,
+#info-container{
+    margin-top: 30px;
+}
+
+#image-container img{
+    border-radius: 10px;
+    max-width: 700px;
+    border: 0.5px solid;
+}
+
+#info-container h1{
+    font-size: 45px;
+    font-weight: bold;
+}
+#info-container p{
+    margin: 0;
+    font-size: 20px;
+    display: flex;
+}
+
+#info-container ion-icon{
+    font-size: 20px;
+    margin-right: 5px;
+    color: #4e93e2;
+}
+
+
+/* Footer */
+footer{
+    text-align: center;
+    background-color: #4e93e2;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    padding: 10px;
+}
+footer p{
+    margin-bottom: 0;
+}
